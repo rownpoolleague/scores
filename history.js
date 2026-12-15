@@ -27,11 +27,11 @@ const history = [
     "winPct": "30%",
     "hc": 2,
     "history": [
-      {"date": "12/1/2026", "gw": 2, "innings": 8, "hash": "4.000", "week": 1},
-      {"date": "10/27/2026", "gw": 2, "innings": 11, "hash": "5.500", "week": 4},
-      {"date": "4/21/2026", "gw": 3, "innings": 21, "hash": "7.000", "week": 8},
-      {"date": "4/14/2026", "gw": 0, "innings": 17, "hash": "15.000", "week": 10},
-      {"date": "4/21/2026", "gw": 0, "innings": 8, "hash": "15.000", "week": 8}
+      {"date": "12/1/2026", "gw": 2, "innings": 8, "hash": "4.000", "week": 2},
+      {"date": "10/27/2026", "gw": 2, "innings": 11, "hash": "5.500", "week": 5},
+      {"date": "4/21/2026", "gw": 3, "innings": 21, "hash": "7.000", "week": 9},
+      {"date": "4/21/2026", "gw": 0, "innings": 8, "hash": "15.000", "week": 9},
+      {"date": "5/5/2026", "gw": 2, "innings": 34, "hash": "15.000", "week": 8}
     ]
   },
   {
@@ -40,11 +40,11 @@ const history = [
     "winPct": "50%",
     "hc": 4,
     "history": [
-      {"date": "11/24/2026", "gw": 4, "innings": 10, "hash": "2.500", "week": 2},
-      {"date": "10/6/2026", "gw": 4, "innings": 17, "hash": "4.250", "week": 8},
-      {"date": "12/1/2026", "gw": 4, "innings": 17, "hash": "4.250", "week": 1},
-      {"date": "10/6/2026", "gw": 4, "innings": 20, "hash": "5.000", "week": 8},
-      {"date": "10/27/2026", "gw": 4, "innings": 24, "hash": "6.000", "week": 5}
+      {"date": "11/24/2026", "gw": 4, "innings": 10, "hash": "2.500", "week": 3},
+      {"date": "10/6/2026", "gw": 4, "innings": 17, "hash": "4.250", "week": 9},
+      {"date": "12/1/2026", "gw": 4, "innings": 17, "hash": "4.250", "week": 2},
+      {"date": "10/6/2026", "gw": 4, "innings": 20, "hash": "5.000", "week": 9},
+      {"date": "10/27/2026", "gw": 4, "innings": 24, "hash": "6.000", "week": 6}
     ]
   },
   {
@@ -53,11 +53,11 @@ const history = [
     "winPct": "50%",
     "hc": 2,
     "history": [
-      {"date": "9/22/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 3},
-      {"date": "11/17/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 1},
-      {"date": "9/15/2026", "gw": 3, "innings": 26, "hash": "8.667", "week": 4},
-      {"date": "4/21/2026", "gw": 2, "innings": 24, "hash": "12.000", "week": 5},
-      {"date": "2/17/2026", "gw": 1, "innings": 30, "hash": "15.000", "week": 10}
+      {"date": "9/22/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 4},
+      {"date": "11/17/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 2},
+      {"date": "9/15/2026", "gw": 3, "innings": 26, "hash": "8.667", "week": 5},
+      {"date": "4/21/2026", "gw": 2, "innings": 24, "hash": "12.000", "week": 6},
+      {"date": "3/3/2026", "gw": 0, "innings": 13, "hash": "15.000", "week": 10}
     ]
   },
   {
@@ -88,65 +88,66 @@ const history = [
   },
   {
     "name": "Jim Czenk",
-    "currentHash": "8.700",
+    "currentHash": "9.400",
     "winPct": "50%",
     "hc": 2,
     "history": [
-      {"date": "10/13/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 8},
-      {"date": "10/20/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 7},
-      {"date": "11/17/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 3},
-      {"date": "11/3/2026", "gw": 2, "innings": 18, "hash": "9.000", "week": 5},
-      {"date": "9/29/2026", "gw": 2, "innings": 23, "hash": "11.500", "week": 10}
+      {"date": "10/13/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 9},
+      {"date": "10/20/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 8},
+      {"date": "11/17/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 4},
+      {"date": "11/3/2026", "gw": 2, "innings": 18, "hash": "9.000", "week": 6},
+      {"date": "10/6/2026", "gw": 0, "innings": 14, "hash": "15.000", "week": 10}
     ]
   },
   {
     "name": "Ruth Drozdek",
     "currentHash": "9.300",
-    "winPct": "50%",
+    "winPct": "43%",
     "hc": 2,
     "history": [
-      {"date": "9/22/2026", "gw": 2, "innings": 12, "hash": "6.000", "week": 5},
-      {"date": "10/20/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 3},
-      {"date": "9/8/2026", "gw": 2, "innings": 17, "hash": "8.500", "week": 6},
+      {"date": "9/22/2026", "gw": 2, "innings": 12, "hash": "6.000", "week": 6},
+      {"date": "10/20/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 4},
+      {"date": "9/8/2026", "gw": 2, "innings": 17, "hash": "8.500", "week": 7},
       {"date": "Master", "gw": 0, "innings": 0, "hash": "9.000", "week": 1},
-      {"date": "10/6/2026", "gw": 0, "innings": 17, "hash": "15.000", "week": 4}
+      {"date": "10/6/2026", "gw": 0, "innings": 17, "hash": "15.000", "week": 5}
     ]
   },
   {
     "name": "Francisco Ibarra*",
-    "currentHash": "6.433",
+    "currentHash": "6.600",
     "winPct": "60%",
     "hc": 4,
     "history": [
-      {"date": "11/3/2026", "gw": 2, "innings": 5, "hash": "2.500", "week": 4},
-      {"date": "12/1/2026", "gw": 4, "innings": 26, "hash": "6.500", "week": 1},
-      {"date": "11/24/2026", "gw": 3, "innings": 22, "hash": "7.333", "week": 2},
-      {"date": "9/22/2026", "gw": 2, "innings": 15, "hash": "7.500", "week": 10},
-      {"date": "10/20/2026", "gw": 3, "innings": 25, "hash": "8.333", "week": 5}
+      {"date": "11/3/2026", "gw": 2, "innings": 5, "hash": "2.500", "week": 5},
+      {"date": "12/1/2026", "gw": 4, "innings": 26, "hash": "6.500", "week": 2},
+      {"date": "11/24/2026", "gw": 3, "innings": 22, "hash": "7.333", "week": 3},
+      {"date": "10/20/2026", "gw": 3, "innings": 25, "hash": "8.333", "week": 6},
+      {"date": "10/20/2026", "gw": 3, "innings": 25, "hash": "8.333", "week": 6}
     ]
   },
   {
     "name": "Ignasio Gutierrez*",
-    "currentHash": "9.700",
-    "winPct": "40%",
+    "currentHash": "10.700",
+    "winPct": "30%",
     "hc": 2,
     "history": [
-      {"date": "11/10/2026", "gw": 2, "innings": 9, "hash": "4.500", "week": 3},
-      {"date": "9/15/2026", "gw": 2, "innings": 13, "hash": "6.500", "week": 9},
-      {"date": "9/8/2026", "gw": 2, "innings": 20, "hash": "10.000", "week": 10},
-      {"date": "12/1/2026", "gw": 2, "innings": 25, "hash": "12.500", "week": 1},
-      {"date": "9/29/2026", "gw": 0, "innings": 19, "hash": "15.000", "week": 8}
+      {"date": "11/10/2026", "gw": 2, "innings": 9, "hash": "4.500", "week": 4},
+      {"date": "9/15/2026", "gw": 2, "innings": 13, "hash": "6.500", "week": 10},
+      {"date": "12/1/2026", "gw": 2, "innings": 25, "hash": "12.500", "week": 2},
+      {"date": "9/29/2026", "gw": 0, "innings": 19, "hash": "15.000", "week": 9},
+      {"date": "10/6/2026", "gw": 0, "innings": 18, "hash": "15.000", "week": 8}
     ]
   },
   {
     "name": "Jay Munoz",
-    "currentHash": "12.333",
+    "currentHash": "13.000",
     "winPct": "0%",
     "hc": 2,
     "history": [
       {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "10/13/2026", "gw": 0, "innings": 14, "hash": "15.000", "week": 3},
-      {"date": "12/1/2026", "gw": 0, "innings": 22, "hash": "15.000", "week": 2}
+      {"date": "10/13/2026", "gw": 0, "innings": 14, "hash": "15.000", "week": 4},
+      {"date": "12/1/2026", "gw": 0, "innings": 22, "hash": "15.000", "week": 3},
+      {"date": "12/8/2026", "gw": 0, "innings": 14, "hash": "15.000", "week": 2}
     ]
   },
   {
@@ -168,24 +169,24 @@ const history = [
     "winPct": "0%",
     "hc": 2,
     "history": [
-      {"date": "9/22/2026", "gw": 1, "innings": 50, "hash": "15.000", "week": 10},
-      {"date": "9/29/2026", "gw": 0, "innings": 23, "hash": "15.000", "week": 9},
-      {"date": "10/6/2026", "gw": 0, "innings": 10, "hash": "15.000", "week": 8},
-      {"date": "10/13/2026", "gw": 1, "innings": 25, "hash": "15.000", "week": 7},
-      {"date": "10/20/2026", "gw": 0, "innings": 22, "hash": "15.000", "week": 6}
+      {"date": "9/29/2026", "gw": 0, "innings": 23, "hash": "15.000", "week": 10},
+      {"date": "10/6/2026", "gw": 0, "innings": 10, "hash": "15.000", "week": 9},
+      {"date": "10/13/2026", "gw": 1, "innings": 25, "hash": "15.000", "week": 8},
+      {"date": "10/20/2026", "gw": 0, "innings": 22, "hash": "15.000", "week": 7},
+      {"date": "11/3/2026", "gw": 0, "innings": 20, "hash": "15.000", "week": 6}
     ]
   },
   {
     "name": "Tomas Ramirez*",
-    "currentHash": "9.900",
-    "winPct": "50%",
+    "currentHash": "11.200",
+    "winPct": "40%",
     "hc": 2,
     "history": [
-      {"date": "9/15/2026", "gw": 2, "innings": 15, "hash": "7.500", "week": 10},
-      {"date": "9/22/2026", "gw": 2, "innings": 17, "hash": "8.500", "week": 9},
-      {"date": "11/10/2026", "gw": 2, "innings": 18, "hash": "9.000", "week": 3},
-      {"date": "11/24/2026", "gw": 2, "innings": 23, "hash": "11.500", "week": 2},
-      {"date": "9/30/2026", "gw": 3, "innings": 39, "hash": "13.000", "week": 8}
+      {"date": "9/22/2026", "gw": 2, "innings": 17, "hash": "8.500", "week": 10},
+      {"date": "11/10/2026", "gw": 2, "innings": 18, "hash": "9.000", "week": 4},
+      {"date": "11/24/2026", "gw": 2, "innings": 23, "hash": "11.500", "week": 3},
+      {"date": "9/30/2026", "gw": 3, "innings": 39, "hash": "13.000", "week": 9},
+      {"date": "10/6/2026", "gw": 1, "innings": 14, "hash": "14.000", "week": 8}
     ]
   },
   {
@@ -203,13 +204,14 @@ const history = [
   },
   {
     "name": "Alex Guajardo",
-    "currentHash": "8.167",
+    "currentHash": "9.875",
     "winPct": "0%",
     "hc": 2,
     "history": [
       {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "11/10/2026", "gw": 1, "innings": 8, "hash": "8.000", "week": 3},
-      {"date": "11/24/2026", "gw": 2, "innings": 19, "hash": "9.500", "week": 2}
+      {"date": "11/10/2026", "gw": 1, "innings": 8, "hash": "8.000", "week": 4},
+      {"date": "11/24/2026", "gw": 2, "innings": 19, "hash": "9.500", "week": 3},
+      {"date": "12/8/2026", "gw": 1, "innings": 25, "hash": "15.000", "week": 2}
     ]
   },
   {
@@ -241,19 +243,19 @@ const history = [
   {
     "name": "Jay Mitch",
     "currentHash": "11.800",
-    "winPct": "20%",
+    "winPct": "17%",
     "hc": 2,
     "history": [
       {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "12/1/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 2},
-      {"date": "9/15/2026", "gw": 0, "innings": 15, "hash": "15.000", "week": 5},
-      {"date": "9/22/2026", "gw": 0, "innings": 12, "hash": "15.000", "week": 4},
-      {"date": "11/17/2026", "gw": 0, "innings": 23, "hash": "15.000", "week": 3}
+      {"date": "12/1/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 3},
+      {"date": "9/15/2026", "gw": 0, "innings": 15, "hash": "15.000", "week": 6},
+      {"date": "9/22/2026", "gw": 0, "innings": 12, "hash": "15.000", "week": 5},
+      {"date": "11/17/2026", "gw": 0, "innings": 23, "hash": "15.000", "week": 4}
     ]
   },
   {
     "name": "Jim Bullock*",
-    "currentHash": "2.333",
+    "currentHash": "2.400",
     "winPct": "70%",
     "hc": 6,
     "history": [
@@ -266,14 +268,14 @@ const history = [
   },
   {
     "name": "Joe Cooper",
-    "currentHash": "11.500",
+    "currentHash": "10.300",
     "winPct": "10%",
     "hc": 2,
     "history": [
-      {"date": "5/5/2026", "gw": 2, "innings": 13, "hash": "6.500", "week": 7},
-      {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "9/29/2026", "gw": 0, "innings": 17, "hash": "14.000", "week": 4},
-      {"date": "3/24/2026", "gw": 0, "innings": 17, "hash": "15.000", "week": 10},
+      {"date": "9/15/2026", "gw": 1, "innings": 34, "hash": "6.500", "week": 6},
+      {"date": "3/24/2026", "gw": 0, "innings": 17, "hash": "7.000", "week": 10},
+      {"date": "12/8/2026", "gw": 1, "innings": 9, "hash": "9.000", "week": 1},
+      {"date": "11/10/2026", "gw": 2, "innings": 28, "hash": "14.000", "week": 3},
       {"date": "3/31/2026", "gw": 1, "innings": 25, "hash": "15.000", "week": 9}
     ]
   },
@@ -283,24 +285,24 @@ const history = [
     "winPct": "50%",
     "hc": 3,
     "history": [
-      {"date": "9/22/2026", "gw": 2, "innings": 8, "hash": "4.000", "week": 8},
-      {"date": "9/15/2026", "gw": 2, "innings": 12, "hash": "6.000", "week": 9},
-      {"date": "11/17/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 2},
-      {"date": "9/29/2026", "gw": 3, "innings": 23, "hash": "7.667", "week": 7},
-      {"date": "10/20/2026", "gw": 3, "innings": 25, "hash": "8.333", "week": 4}
+      {"date": "9/22/2026", "gw": 2, "innings": 8, "hash": "4.000", "week": 9},
+      {"date": "9/15/2026", "gw": 2, "innings": 12, "hash": "6.000", "week": 10},
+      {"date": "11/17/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 3},
+      {"date": "9/29/2026", "gw": 3, "innings": 23, "hash": "7.667", "week": 8},
+      {"date": "10/20/2026", "gw": 3, "innings": 25, "hash": "8.333", "week": 5}
     ]
   },
   {
     "name": "Peggy Wood",
-    "currentHash": "12.333",
-    "winPct": "40%",
+    "currentHash": "13.000",
+    "winPct": "30%",
     "hc": 2,
     "history": [
-      {"date": "9/29/2026", "gw": 2, "innings": 18, "hash": "9.000", "week": 6},
-      {"date": "12/1/2026", "gw": 2, "innings": 22, "hash": "11.000", "week": 1},
-      {"date": "4/28/2026", "gw": 3, "innings": 35, "hash": "11.667", "week": 10},
-      {"date": "5/5/2026", "gw": 1, "innings": 21, "hash": "15.000", "week": 9},
-      {"date": "9/8/2026", "gw": 2, "innings": 35, "hash": "15.000", "week": 8}
+      {"date": "9/29/2026", "gw": 2, "innings": 18, "hash": "9.000", "week": 7},
+      {"date": "12/1/2026", "gw": 2, "innings": 22, "hash": "11.000", "week": 2},
+      {"date": "5/5/2026", "gw": 1, "innings": 21, "hash": "15.000", "week": 10},
+      {"date": "9/8/2026", "gw": 2, "innings": 35, "hash": "15.000", "week": 9},
+      {"date": "9/22/2026", "gw": 0, "innings": 14, "hash": "15.000", "week": 8}
     ]
   },
   {
@@ -309,11 +311,11 @@ const history = [
     "winPct": "50%",
     "hc": 3,
     "history": [
-      {"date": "10/27/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 3},
-      {"date": "9/29/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 7},
-      {"date": "9/22/2026", "gw": 3, "innings": 31, "hash": "10.333", "week": 8},
-      {"date": "10/7/2026", "gw": 3, "innings": 31, "hash": "10.333", "week": 6},
-      {"date": "12/2/2026", "gw": 3, "innings": 33, "hash": "11.000", "week": 1}
+      {"date": "10/27/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 4},
+      {"date": "9/29/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 8},
+      {"date": "9/22/2026", "gw": 3, "innings": 31, "hash": "10.333", "week": 9},
+      {"date": "10/7/2026", "gw": 3, "innings": 31, "hash": "10.333", "week": 7},
+      {"date": "12/2/2026", "gw": 3, "innings": 33, "hash": "11.000", "week": 2}
     ]
   },
   {
@@ -357,66 +359,67 @@ const history = [
   },
   {
     "name": "Javier Mauricio",
-    "currentHash": "7.933",
-    "winPct": "40%",
+    "currentHash": "7.200",
+    "winPct": "50%",
     "hc": 3,
     "history": [
-      {"date": "9/15/2026", "gw": 3, "innings": 10, "hash": "3.333", "week": 9},
-      {"date": "12/2/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 1},
-      {"date": "10/20/2026", "gw": 3, "innings": 27, "hash": "9.000", "week": 4},
-      {"date": "9/22/2026", "gw": 3, "innings": 28, "hash": "9.333", "week": 8},
-      {"date": "9/8/2026", "gw": 2, "innings": 24, "hash": "12.000", "week": 10}
+      {"date": "9/15/2026", "gw": 3, "innings": 10, "hash": "3.333", "week": 10},
+      {"date": "12/2/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 2},
+      {"date": "12/8/2026", "gw": 3, "innings": 25, "hash": "8.333", "week": 1},
+      {"date": "10/20/2026", "gw": 3, "innings": 27, "hash": "9.000", "week": 5},
+      {"date": "9/22/2026", "gw": 3, "innings": 28, "hash": "9.333", "week": 9}
     ]
   },
   {
     "name": "John Jester",
-    "currentHash": "10.667",
-    "winPct": "50%",
+    "currentHash": "11.533",
+    "winPct": "40%",
     "hc": 2,
     "history": [
       {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "11/17/2026", "gw": 2, "innings": 20, "hash": "10.000", "week": 2},
-      {"date": "10/6/2026", "gw": 3, "innings": 32, "hash": "10.667", "week": 4},
-      {"date": "10/27/2026", "gw": 0, "innings": 22, "hash": "15.000", "week": 3}
+      {"date": "11/17/2026", "gw": 2, "innings": 20, "hash": "10.000", "week": 3},
+      {"date": "10/6/2026", "gw": 3, "innings": 32, "hash": "10.667", "week": 5},
+      {"date": "10/27/2026", "gw": 0, "innings": 22, "hash": "15.000", "week": 4},
+      {"date": "12/9/2026", "gw": 1, "innings": 22, "hash": "15.000", "week": 2}
     ]
   },
   {
     "name": "Doc Halek",
-    "currentHash": "5.400",
-    "winPct": "30%",
+    "currentHash": "5.800",
+    "winPct": "40%",
     "hc": 4,
     "history": [
-      {"date": "9/15/2026", "gw": 4, "innings": 12, "hash": "3.000", "week": 10},
-      {"date": "9/29/2026", "gw": 5, "innings": 23, "hash": "4.600", "week": 8},
-      {"date": "10/13/2026", "gw": 5, "innings": 26, "hash": "5.200", "week": 7},
-      {"date": "10/20/2026", "gw": 5, "innings": 31, "hash": "6.200", "week": 5},
-      {"date": "11/3/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 4}
+      {"date": "9/29/2026", "gw": 5, "innings": 23, "hash": "4.600", "week": 9},
+      {"date": "12/8/2026", "gw": 4, "innings": 20, "hash": "5.000", "week": 1},
+      {"date": "10/13/2026", "gw": 5, "innings": 26, "hash": "5.200", "week": 8},
+      {"date": "10/20/2026", "gw": 5, "innings": 31, "hash": "6.200", "week": 6},
+      {"date": "11/3/2026", "gw": 2, "innings": 16, "hash": "8.000", "week": 5}
     ]
   },
   {
     "name": "Don Murphy",
-    "currentHash": "5.783",
+    "currentHash": "6.033",
     "winPct": "60%",
     "hc": 4,
     "history": [
-      {"date": "9/8/2026", "gw": 4, "innings": 19, "hash": "4.750", "week": 8},
-      {"date": "4/28/2026", "gw": 3, "innings": 15, "hash": "5.000", "week": 10},
-      {"date": "5/5/2026", "gw": 4, "innings": 25, "hash": "6.250", "week": 9},
-      {"date": "9/15/2026", "gw": 4, "innings": 25, "hash": "6.250", "week": 7},
-      {"date": "11/3/2026", "gw": 3, "innings": 20, "hash": "6.667", "week": 1}
+      {"date": "9/8/2026", "gw": 4, "innings": 19, "hash": "4.750", "week": 9},
+      {"date": "5/5/2026", "gw": 4, "innings": 25, "hash": "6.250", "week": 10},
+      {"date": "9/15/2026", "gw": 4, "innings": 25, "hash": "6.250", "week": 8},
+      {"date": "12/8/2026", "gw": 4, "innings": 25, "hash": "6.250", "week": 1},
+      {"date": "11/3/2026", "gw": 3, "innings": 20, "hash": "6.667", "week": 2}
     ]
   },
   {
     "name": "Juergen Jackert",
-    "currentHash": "5.133",
+    "currentHash": "4.717",
     "winPct": "80%",
     "hc": 4,
     "history": [
-      {"date": "12/1/2026", "gw": 3, "innings": 7, "hash": "2.333", "week": 1},
-      {"date": "11/24/2026", "gw": 3, "innings": 13, "hash": "4.333", "week": 3},
-      {"date": "10/20/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 5},
-      {"date": "9/22/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 8},
-      {"date": "11/3/2026", "gw": 3, "innings": 22, "hash": "7.333", "week": 4}
+      {"date": "12/1/2026", "gw": 3, "innings": 7, "hash": "2.333", "week": 2},
+      {"date": "11/24/2026", "gw": 3, "innings": 13, "hash": "4.333", "week": 4},
+      {"date": "12/8/2026", "gw": 4, "innings": 21, "hash": "5.250", "week": 1},
+      {"date": "10/20/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 6},
+      {"date": "9/22/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 9}
     ]
   },
   {
@@ -447,28 +450,28 @@ const history = [
   },
   {
     "name": "Don Rak*",
-    "currentHash": "5.097",
+    "currentHash": "5.147",
     "winPct": "40%",
     "hc": 5,
     "history": [
-      {"date": "4/28/2026", "gw": 6, "innings": 22, "hash": "3.667", "week": 9},
-      {"date": "11/17/2026", "gw": 5, "innings": 25, "hash": "5.000", "week": 3},
-      {"date": "11/24/2026", "gw": 5, "innings": 27, "hash": "5.400", "week": 2},
-      {"date": "5/5/2026", "gw": 6, "innings": 34, "hash": "5.667", "week": 8},
-      {"date": "4/21/2026", "gw": 4, "innings": 23, "hash": "5.750", "week": 10}
+      {"date": "4/28/2026", "gw": 6, "innings": 22, "hash": "3.667", "week": 10},
+      {"date": "11/17/2026", "gw": 5, "innings": 25, "hash": "5.000", "week": 4},
+      {"date": "11/24/2026", "gw": 5, "innings": 27, "hash": "5.400", "week": 3},
+      {"date": "5/5/2026", "gw": 6, "innings": 34, "hash": "5.667", "week": 9},
+      {"date": "10/13/2026", "gw": 2, "innings": 12, "hash": "6.000", "week": 5}
     ]
   },
   {
     "name": "Brian Martello",
-    "currentHash": "10.933",
-    "winPct": "20%",
+    "currentHash": "9.033",
+    "winPct": "33%",
     "hc": 2,
     "history": [
+      {"date": "12/8/2026", "gw": 2, "innings": 11, "hash": "5.500", "week": 2},
       {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "9/29/2026", "gw": 3, "innings": 26, "hash": "8.667", "week": 5},
-      {"date": "12/1/2026", "gw": 1, "innings": 9, "hash": "9.000", "week": 2},
-      {"date": "10/20/2026", "gw": 0, "innings": 16, "hash": "15.000", "week": 4},
-      {"date": "11/17/2026", "gw": 1, "innings": 26, "hash": "15.000", "week": 3}
+      {"date": "9/29/2026", "gw": 3, "innings": 26, "hash": "8.667", "week": 6},
+      {"date": "12/1/2026", "gw": 1, "innings": 9, "hash": "9.000", "week": 3},
+      {"date": "10/20/2026", "gw": 0, "innings": 16, "hash": "15.000", "week": 5}
     ]
   },
   {
@@ -512,67 +515,67 @@ const history = [
   },
   {
     "name": "Sergio Sanchez",
-    "currentHash": "5.100",
+    "currentHash": "5.400",
     "winPct": "70%",
     "hc": 4,
     "history": [
-      {"date": "11/24/2026", "gw": 4, "innings": 16, "hash": "4.000", "week": 1},
-      {"date": "10/6/2026", "gw": 4, "innings": 19, "hash": "4.750", "week": 6},
-      {"date": "9/29/2026", "gw": 4, "innings": 21, "hash": "5.250", "week": 7},
-      {"date": "11/3/2026", "gw": 4, "innings": 21, "hash": "5.250", "week": 4},
-      {"date": "4/21/2026", "gw": 4, "innings": 25, "hash": "6.250", "week": 10}
+      {"date": "11/24/2026", "gw": 4, "innings": 16, "hash": "4.000", "week": 2},
+      {"date": "10/6/2026", "gw": 4, "innings": 19, "hash": "4.750", "week": 7},
+      {"date": "9/29/2026", "gw": 4, "innings": 21, "hash": "5.250", "week": 8},
+      {"date": "11/3/2026", "gw": 4, "innings": 21, "hash": "5.250", "week": 5},
+      {"date": "11/10/2026", "gw": 4, "innings": 31, "hash": "7.750", "week": 4}
     ]
   },
   {
     "name": "Jose Noe",
-    "currentHash": "5.900",
-    "winPct": "86%",
+    "currentHash": "5.850",
+    "winPct": "88%",
     "hc": 4,
     "history": [
-      {"date": "10/13/2026", "gw": 2, "innings": 9, "hash": "4.500", "week": 6},
-      {"date": "11/24/2026", "gw": 3, "innings": 15, "hash": "5.000", "week": 2},
-      {"date": "11/3/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 4},
-      {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "11/17/2026", "gw": 3, "innings": 21, "hash": "7.000", "week": 3}
+      {"date": "10/13/2026", "gw": 2, "innings": 9, "hash": "4.500", "week": 7},
+      {"date": "11/24/2026", "gw": 3, "innings": 15, "hash": "5.000", "week": 3},
+      {"date": "11/3/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 5},
+      {"date": "12/8/2026", "gw": 4, "innings": 27, "hash": "6.750", "week": 2},
+      {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1}
     ]
   },
   {
     "name": "Mario Orenday",
-    "currentHash": "4.900",
-    "winPct": "50%",
+    "currentHash": "4.750",
+    "winPct": "60%",
     "hc": 4,
     "history": [
-      {"date": "10/6/2026", "gw": 4, "innings": 12, "hash": "3.000", "week": 7},
-      {"date": "10/13/2026", "gw": 4, "innings": 16, "hash": "4.000", "week": 6},
-      {"date": "11/24/2026", "gw": 4, "innings": 18, "hash": "4.500", "week": 1},
-      {"date": "10/20/2026", "gw": 4, "innings": 24, "hash": "6.000", "week": 5},
-      {"date": "9/8/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 10}
+      {"date": "10/6/2026", "gw": 4, "innings": 12, "hash": "3.000", "week": 8},
+      {"date": "10/13/2026", "gw": 4, "innings": 16, "hash": "4.000", "week": 7},
+      {"date": "11/24/2026", "gw": 4, "innings": 18, "hash": "4.500", "week": 2},
+      {"date": "10/20/2026", "gw": 4, "innings": 24, "hash": "6.000", "week": 6},
+      {"date": "12/8/2026", "gw": 4, "innings": 25, "hash": "6.250", "week": 1}
     ]
   },
   {
     "name": "Tony Perez",
-    "currentHash": "5.333",
-    "winPct": "50%",
+    "currentHash": "4.167",
+    "winPct": "60%",
     "hc": 4,
     "history": [
-      {"date": "10/6/2026", "gw": 3, "innings": 10, "hash": "3.333", "week": 2},
-      {"date": "3/10/2026", "gw": 4, "innings": 16, "hash": "4.000", "week": 9},
-      {"date": "9/15/2026", "gw": 3, "innings": 12, "hash": "4.000", "week": 4},
-      {"date": "9/8/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 5},
-      {"date": "3/3/2026", "gw": 3, "innings": 28, "hash": "9.333", "week": 10}
+      {"date": "10/6/2026", "gw": 3, "innings": 10, "hash": "3.333", "week": 3},
+      {"date": "12/8/2026", "gw": 4, "innings": 14, "hash": "3.500", "week": 1},
+      {"date": "3/10/2026", "gw": 4, "innings": 16, "hash": "4.000", "week": 10},
+      {"date": "9/15/2026", "gw": 3, "innings": 12, "hash": "4.000", "week": 5},
+      {"date": "9/8/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 6}
     ]
   },
   {
     "name": "Felipe Ochoa",
-    "currentHash": "7.933",
-    "winPct": "60%",
+    "currentHash": "7.667",
+    "winPct": "70%",
     "hc": 3,
     "history": [
-      {"date": "10/6/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 6},
-      {"date": "9/22/2026", "gw": 3, "innings": 21, "hash": "7.000", "week": 7},
-      {"date": "10/13/2026", "gw": 3, "innings": 21, "hash": "7.000", "week": 5},
-      {"date": "9/8/2026", "gw": 3, "innings": 29, "hash": "9.667", "week": 9},
-      {"date": "9/15/2026", "gw": 3, "innings": 30, "hash": "10.000", "week": 8}
+      {"date": "10/6/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 7},
+      {"date": "9/22/2026", "gw": 3, "innings": 21, "hash": "7.000", "week": 8},
+      {"date": "10/13/2026", "gw": 3, "innings": 21, "hash": "7.000", "week": 6},
+      {"date": "12/9/2026", "gw": 3, "innings": 26, "hash": "8.667", "week": 1},
+      {"date": "9/8/2026", "gw": 3, "innings": 29, "hash": "9.667", "week": 10}
     ]
   },
   {
@@ -594,37 +597,50 @@ const history = [
     "winPct": "50%",
     "hc": 4,
     "history": [
-      {"date": "10/27/2026", "gw": 3, "innings": 11, "hash": "3.667", "week": 7},
-      {"date": "10/20/2026", "gw": 3, "innings": 14, "hash": "4.667", "week": 8},
-      {"date": "10/6/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 9},
-      {"date": "11/17/2026", "gw": 4, "innings": 29, "hash": "7.250", "week": 5},
-      {"date": "11/10/2026", "gw": 3, "innings": 23, "hash": "7.667", "week": 6}
+      {"date": "10/27/2026", "gw": 3, "innings": 11, "hash": "3.667", "week": 8},
+      {"date": "10/20/2026", "gw": 3, "innings": 14, "hash": "4.667", "week": 9},
+      {"date": "10/6/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 10},
+      {"date": "11/17/2026", "gw": 4, "innings": 29, "hash": "7.250", "week": 6},
+      {"date": "11/10/2026", "gw": 3, "innings": 23, "hash": "7.667", "week": 7}
     ]
   },
   {
     "name": "Miguel Arias*",
-    "currentHash": "9.000",
-    "winPct": "40%",
-    "hc": 2,
+    "currentHash": "7.700",
+    "winPct": "50%",
+    "hc": 3,
     "history": [
-      {"date": "10/27/2026", "gw": 2, "innings": 10, "hash": "5.000", "week": 5},
-      {"date": "10/27/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 5},
-      {"date": "12/1/2026", "gw": 2, "innings": 17, "hash": "8.500", "week": 1},
-      {"date": "11/17/2026", "gw": 2, "innings": 19, "hash": "9.500", "week": 3},
-      {"date": "9/29/2026", "gw": 0, "innings": 16, "hash": "15.000", "week": 10}
+      {"date": "10/27/2026", "gw": 2, "innings": 10, "hash": "5.000", "week": 6},
+      {"date": "10/27/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 6},
+      {"date": "12/1/2026", "gw": 2, "innings": 17, "hash": "8.500", "week": 2},
+      {"date": "12/8/2026", "gw": 2, "innings": 17, "hash": "8.500", "week": 1},
+      {"date": "11/17/2026", "gw": 2, "innings": 19, "hash": "9.500", "week": 4}
     ]
   },
   {
     "name": "Joey Sanchez*",
-    "currentHash": "8.500",
-    "winPct": "30%",
+    "currentHash": "7.467",
+    "winPct": "40%",
     "hc": 3,
     "history": [
-      {"date": "11/24/2026", "gw": 3, "innings": 14, "hash": "4.667", "week": 2},
-      {"date": "10/20/2026", "gw": 3, "innings": 16, "hash": "5.333", "week": 7},
-      {"date": "9/29/2026", "gw": 2, "innings": 19, "hash": "9.500", "week": 10},
-      {"date": "10/27/2026", "gw": 2, "innings": 22, "hash": "11.000", "week": 6},
-      {"date": "11/17/2026", "gw": 3, "innings": 36, "hash": "12.000", "week": 4}
+      {"date": "12/8/2026", "gw": 3, "innings": 13, "hash": "4.333", "week": 1},
+      {"date": "11/24/2026", "gw": 3, "innings": 14, "hash": "4.667", "week": 3},
+      {"date": "10/20/2026", "gw": 3, "innings": 16, "hash": "5.333", "week": 8},
+      {"date": "10/27/2026", "gw": 2, "innings": 22, "hash": "11.000", "week": 7},
+      {"date": "11/17/2026", "gw": 3, "innings": 36, "hash": "12.000", "week": 5}
+    ]
+  },
+  {
+    "name": "Julio Puente",
+    "currentHash": "8.100",
+    "winPct": "50%",
+    "hc": 2,
+    "history": [
+      {"date": "12/8/2026", "gw": 2, "innings": 10, "hash": "5.000", "week": 1},
+      {"date": "4/1/2025", "gw": 2, "innings": 15, "hash": "7.500", "week": 5},
+      {"date": "4/15/2025", "gw": 2, "innings": 17, "hash": "8.500", "week": 4},
+      {"date": "5/6/2025", "gw": 2, "innings": 18, "hash": "9.000", "week": 3},
+      {"date": "3/4/2025", "gw": 2, "innings": 21, "hash": "10.500", "week": 9}
     ]
   },
   {
@@ -642,15 +658,15 @@ const history = [
   },
   {
     "name": "Garanta Rodriguez",
-    "currentHash": "10.600",
-    "winPct": "17%",
+    "currentHash": "9.600",
+    "winPct": "29%",
     "hc": 2,
     "history": [
       {"date": "New Player", "gw": 0, "innings": 0, "hash": "7.000", "week": 1},
-      {"date": "10/27/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 4},
-      {"date": "9/29/2026", "gw": 1, "innings": 9, "hash": "9.000", "week": 6},
-      {"date": "10/20/2026", "gw": 1, "innings": 31, "hash": "15.000", "week": 5},
-      {"date": "11/10/2026", "gw": 0, "innings": 9, "hash": "15.000", "week": 3}
+      {"date": "10/27/2026", "gw": 2, "innings": 14, "hash": "7.000", "week": 5},
+      {"date": "9/29/2026", "gw": 1, "innings": 9, "hash": "9.000", "week": 7},
+      {"date": "12/8/2026", "gw": 2, "innings": 20, "hash": "10.000", "week": 2},
+      {"date": "10/20/2026", "gw": 1, "innings": 31, "hash": "15.000", "week": 6}
     ]
   },
   {
@@ -759,15 +775,15 @@ const history = [
   },
   {
     "name": "Tom Schroeder",
-    "currentHash": "6.100",
+    "currentHash": "6.167",
     "winPct": "40%",
     "hc": 3,
     "history": [
-      {"date": "10/6/2026", "gw": 3, "innings": 13, "hash": "4.333", "week": 5},
-      {"date": "3/31/2026", "gw": 3, "innings": 16, "hash": "5.333", "week": 10},
-      {"date": "4/21/2026", "gw": 3, "innings": 16, "hash": "5.333", "week": 9},
-      {"date": "10/14/2026", "gw": 4, "innings": 30, "hash": "7.500", "week": 4},
-      {"date": "9/15/2026", "gw": 1, "innings": 8, "hash": "8.000", "week": 6}
+      {"date": "10/6/2026", "gw": 3, "innings": 13, "hash": "4.333", "week": 6},
+      {"date": "4/21/2026", "gw": 3, "innings": 16, "hash": "5.333", "week": 10},
+      {"date": "12/8/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 1},
+      {"date": "10/14/2026", "gw": 4, "innings": 30, "hash": "7.500", "week": 5},
+      {"date": "9/15/2026", "gw": 1, "innings": 8, "hash": "8.000", "week": 7}
     ]
   },
   {
@@ -789,11 +805,11 @@ const history = [
     "winPct": "50%",
     "hc": 4,
     "history": [
-      {"date": "11/17/2026", "gw": 2, "innings": 9, "hash": "4.500", "week": 3},
-      {"date": "9/15/2026", "gw": 2, "innings": 11, "hash": "5.500", "week": 10},
-      {"date": "9/22/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 9},
-      {"date": "10/6/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 8},
-      {"date": "11/24/2026", "gw": 3, "innings": 22, "hash": "7.333", "week": 2}
+      {"date": "11/17/2026", "gw": 2, "innings": 9, "hash": "4.500", "week": 4},
+      {"date": "12/9/2026", "gw": 4, "innings": 22, "hash": "5.500", "week": 1},
+      {"date": "9/22/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 10},
+      {"date": "10/6/2026", "gw": 3, "innings": 18, "hash": "6.000", "week": 9},
+      {"date": "11/24/2026", "gw": 3, "innings": 22, "hash": "7.333", "week": 3}
     ]
   },
   {
@@ -802,24 +818,24 @@ const history = [
     "winPct": "70%",
     "hc": 4,
     "history": [
-      {"date": "11/17/2026", "gw": 4, "innings": 15, "hash": "3.750", "week": 2},
-      {"date": "10/20/2026", "gw": 3, "innings": 12, "hash": "4.000", "week": 5},
-      {"date": "11/3/2026", "gw": 3, "innings": 12, "hash": "4.000", "week": 3},
-      {"date": "9/23/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 8},
-      {"date": "4/21/2026", "gw": 3, "innings": 23, "hash": "7.667", "week": 10}
+      {"date": "11/17/2026", "gw": 4, "innings": 15, "hash": "3.750", "week": 3},
+      {"date": "10/20/2026", "gw": 3, "innings": 12, "hash": "4.000", "week": 6},
+      {"date": "11/3/2026", "gw": 3, "innings": 12, "hash": "4.000", "week": 4},
+      {"date": "9/23/2026", "gw": 3, "innings": 19, "hash": "6.333", "week": 9},
+      {"date": "10/27/2026", "gw": 3, "innings": 23, "hash": "7.667", "week": 5}
     ]
   },
   {
     "name": "Dan Schroeder",
     "currentHash": "3.987",
-    "winPct": "80%",
+    "winPct": "70%",
     "hc": 5,
     "history": [
-      {"date": "9/22/2026", "gw": 5, "innings": 15, "hash": "3.000", "week": 6},
-      {"date": "9/15/2026", "gw": 3, "innings": 10, "hash": "3.333", "week": 7},
-      {"date": "9/8/2026", "gw": 5, "innings": 21, "hash": "4.200", "week": 8},
-      {"date": "10/13/2026", "gw": 5, "innings": 23, "hash": "4.600", "week": 5},
-      {"date": "12/1/2026", "gw": 5, "innings": 24, "hash": "4.800", "week": 1}
+      {"date": "9/22/2026", "gw": 5, "innings": 15, "hash": "3.000", "week": 7},
+      {"date": "9/15/2026", "gw": 3, "innings": 10, "hash": "3.333", "week": 8},
+      {"date": "9/8/2026", "gw": 5, "innings": 21, "hash": "4.200", "week": 9},
+      {"date": "10/13/2026", "gw": 5, "innings": 23, "hash": "4.600", "week": 6},
+      {"date": "12/1/2026", "gw": 5, "innings": 24, "hash": "4.800", "week": 2}
     ]
   },
   {
@@ -850,15 +866,15 @@ const history = [
   },
   {
     "name": "Roger Gault*",
-    "currentHash": "6.533",
-    "winPct": "60%",
-    "hc": 3,
+    "currentHash": "5.933",
+    "winPct": "70%",
+    "hc": 4,
     "history": [
-      {"date": "12/1/2026", "gw": 3, "innings": 13, "hash": "4.333", "week": 1},
-      {"date": "10/13/2026", "gw": 3, "innings": 14, "hash": "4.667", "week": 6},
-      {"date": "9/29/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 7},
-      {"date": "46273", "gw": 3, "innings": 27, "hash": "9", "week": 8},
-      {"date": "46357", "gw": 2, "innings": 18, "hash": "9", "week": 1}
+      {"date": "12/1/2026", "gw": 3, "innings": 13, "hash": "4.333", "week": 2},
+      {"date": "10/13/2026", "gw": 3, "innings": 14, "hash": "4.667", "week": 7},
+      {"date": "9/29/2026", "gw": 3, "innings": 17, "hash": "5.667", "week": 8},
+      {"date": "46364", "gw": 3, "innings": 18, "hash": "6", "week": 1},
+      {"date": "46273", "gw": 3, "innings": 27, "hash": "9", "week": 9}
     ]
   }
 ];
