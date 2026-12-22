@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="stylesheet" href="themes.css">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>League Main Menu</title>
@@ -18,7 +19,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
-    background-color: #111;
+    background-color: var(--bg-color);
     /* Removed: display: flex; flex-direction: column; min-height: 100vh; */
 }
 .overlay {
@@ -47,7 +48,7 @@ h1 {
     margin-right: auto;   /* centers horizontally with zero vertical spacing */
     text-align: center;
     padding: 4px;
-    background: #1e90ff;
+    background: var(--primary-color);
     color: white;
     text-decoration: none;
     font-size: 24px;
@@ -62,7 +63,7 @@ footer { text-align: center; padding: 20px; position: relative; z-index: 2; }
         .powered-by {
         display: block;
         margin-top: 10px;
-        color: #1e90ff; /* Electric Blue */
+       color: var(--primary-color);
         text-decoration: none;
         font-size: 0.8rem;
         font-weight: bold;
@@ -79,7 +80,7 @@ footer { text-align: center; padding: 20px; position: relative; z-index: 2; }
     width: 100%; 
     /* Ensures the wrapper hits the bottom regardless of browser or app mode */
     min-height: 100dvh;     
-    border: 4px solid #1e90ff;
+    border: 4px solid var(--primary-color);
     border-radius: 0; 
     box-sizing: border-box; 
     
@@ -98,7 +99,7 @@ footer { text-align: center; padding: 20px; position: relative; z-index: 2; }
 }
 </style>
 </head>
-<body>
+<body class="christmas">
     <canvas id="snow-canvas"></canvas>
     <div class="form-wrapper">
 <div class="overlay">
