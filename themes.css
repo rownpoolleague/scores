@@ -1,0 +1,27 @@
+/* DEFAULT THEME */
+:root {
+    --bg-color: #111111;
+    --primary-color: #1e90ff;
+    --text-color: #ffffff;
+}
+
+/* CHRISTMAS THEME */
+body.christmas {
+    --bg-color: #111111;
+    --primary-color: #C41E3A;
+    --text-color: #ffffff;
+}
+
+/* HALLOWEEN THEME */
+body.halloween {
+    --bg-color: #111111;
+    --primary-color: #ff7518;
+    --text-color: #ffffff;
+}
+
+/* ST PATRICK'S DAY THEME */
+body.stpatricks {
+    --bg-color: #111111;
+    --primary-color: #008000;
+    --text-color: #ffffff;
+}
