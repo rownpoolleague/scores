@@ -7,8 +7,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=0.8">
   <style>
     body {
-     background: var(--primary-color);
-     color: var(--primary-color);
+      background: var(--bg-color, #111);
+      color: var(--text-color, #fff);
       font-family: Arial, sans-serif;
       line-height: 1.5;
       font-weight: bold;
@@ -16,6 +16,7 @@
     h1 {
       text-align: center;
       margin-bottom: 30px;
+      color: var(--accent-color, #ffd700);
     }
     table {
       width: 100%;
@@ -23,41 +24,43 @@
       margin-bottom: 40px;
     }
     th, td {
-border: 1px solid var(--primary-color);
+      border: 1px solid var(--border-color, #555);
       padding: 6px;
       text-align: center;
       font-size: 14px;
     }
     th {
-    background: var(--primary-color); color: var(--primary-color);
+      background: var(--header-bg, #222);
+      color: var(--header-text, #fff);
     }
     .section-title {
       font-size: 20px;
       margin-top: 40px;
       margin-bottom: 10px;
-      border-bottom: 1px solid #555;
+      border-bottom: 1px solid var(--border-color, #555);
       padding-bottom: 5px;
-      text-align:center;
+      text-align: center;
+      color: var(--accent-color, #ffd700);
     }
     .back-button {
       display: inline-block;
       margin-top: 30px;
       padding: 8px 16px;
-background: var(--primary-color);
-      color: var(--primary-color);
+      background: var(--button-bg, #c41e3a);
+      color: var(--button-text, #fff);
       border-radius: 6px;
       text-decoration: none;
       font-size: 22px;
-      height:30px;
+      height: 30px;
     }
     .back-button:hover {
-  background: var(--primary-color);
+      background: var(--button-hover, #a01830);
     }
     .form-wrapper {
-    width: 100%; /* Spans full width */
-border: 4px solid var(--primary-color);
-    box-sizing: border-box; /* Crucial: includes padding/border in 100% width */
-}
+      width: 100%;
+      border: 4px solid var(--primary-color, #c41e3a);
+      box-sizing: border-box;
+    }
 
     @media (max-width: 600px) {
       body {
@@ -75,22 +78,23 @@ border: 4px solid var(--primary-color);
       }
 
       .section-title {
-        font-size: 28px; font-color: var(--primary-color);font-weight: bold;
+        font-size: 28px;
+        font-weight: bold;
       }
 
-     .back-button {
-    display: block;
-    margin: 30px auto 0 auto;
-    padding: 8px 16px;
-  background: var(--primary-color);
-color: var(--primary-color);
-    border-radius: 6px;
-    text-decoration: none;
-    font-size: 22px;
-    text-align: center;
-  height:30px;
-     }
-
+      .back-button {
+        display: block;
+        margin: 30px auto 0 auto;
+        padding: 8px 16px;
+        background: var(--button-bg, #c41e3a);
+        color: var(--button-text, #fff);
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 22px;
+        text-align: center;
+        height: 30px;
+      }
+    }
   </style>
 </head>
 <body class="christmas">
@@ -120,19 +124,17 @@ color: var(--primary-color);
 <tr><td>14</td><td>12/8/2026</td><td>5v10(1-4)</td><td>6v4(4-1)</td><td>3v7(0-5)</td><td>2v8(1-4)</td><td>9v1(3-0)</td></tr>
 <tr><td>15</td><td>12/15/2026</td><td>10v6(3-2)</td><td>7v5(2-3)</td><td>8v4(1-4)</td><td>9v3(3-2)</td><td>1v2(0-3)</td></tr>
 <tr><td>16</td><td>12/22/2026</td><td>9 v 7</td><td>6 v 2</td><td>10 v 5</td><td>8 v 4</td><td>3 Bye</td></tr>
-
 </tbody>
-
 </table>
 
- <div class="section-title">Standings</div>
+<div class="section-title">Standings</div>
 <table>
   <thead>
     <tr>
       <th>Team #</th><th>Team Name</th><th>Points</th><th>Home Base</th><th>Phone #</th>
     </tr>
   </thead>
-  <tbody>
+<tbody>
 <tr><td>9</td><td>Killer Instinct</td><td>54</td><td>Coaches</td><td>708-629-0685</td></tr>
 <tr><td>7</td><td>Five Amigos</td><td>52</td><td>Half Time</td><td>708-371-9992</td></tr>
 <tr><td>6</td><td>Eight on Break</td><td>40</td><td>Half Time</td><td>708-371-9992</td></tr>
@@ -143,11 +145,10 @@ color: var(--primary-color);
 <tr><td>4</td><td>PAC_8LA</td><td>31</td><td>Half Time</td><td>708-371-9992</td></tr>
 <tr><td>3</td><td>Lynn's Amigo's</td><td>29</td><td>Dirty D's</td><td>708-824-0285</td></tr>
 <tr><td>1</td><td>BYE</td><td>10</td><td>BYE</td><td>BYE</td></tr>
-
 </tbody>
 </table>
 
 <a class="back-button" href="index.html">Main Menu</a>
-
+</div>
 </body>
 </html>
