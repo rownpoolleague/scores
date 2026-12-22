@@ -57,6 +57,15 @@ input[type="number"] { width: 35px; padding: 4px 6px; font-size: 20px; backgroun
   margin-top: 20px; 
   box-sizing: border-box; 
 }
+#playerNamesHeader,
+#lagWinnerHeader,
+#lagLoserHeader {
+  position: relative;
+  z-index: 3;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
 #timerBox { display: none; position: fixed; width: 130px; top: 50%; left: 50%; transform: translate(-50%, -50%); background: #000; color: #fff; padding: 15px; border-radius: 8px; border: 2px solid #1e90ff; box-shadow: 0 4px 20px rgba(0,0,0,0.8); z-index: 10000; text-align: center; }
 #timerValue { font-size: 1.8em; font-weight: bold; display: block; margin-bottom: 5px; }
 .closeBtn { background: crimson; border: none; color: white; border-radius: 4px; cursor: pointer; padding: 5px 10px; }
@@ -378,6 +387,7 @@ function confirmLag(isWinner) {
         document.getElementById("pA_hc").value = hc;
         const header = document.getElementById("lagWinnerHeader");
         header.textContent = name;
+        header.style.visibility = "visible";
         header.classList.add("active");
         document.getElementById("statusText").textContent = "Tap a Player to Set Lag Loser and Begin Match";
     } else {
@@ -385,6 +395,7 @@ function confirmLag(isWinner) {
         document.getElementById("pB_hc").value = hc;
         const header = document.getElementById("lagLoserHeader");
         header.textContent = name;
+        header.style.visibility = "visible";
         header.classList.add("active");
         document.getElementById("matchInnings").value = 0;
         
