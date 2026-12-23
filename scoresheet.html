@@ -603,14 +603,18 @@ document.getElementById("submitMatch").onclick = async function() {
     if (newLeadsFound.length > 0) {
         const containsLeader = newLeadsFound.some(msg => msg.includes("takes the lead"));
         const msg = containsLeader ? `*** 🏆 NEW LIFETIME LEAGUE LEADER: ${newLeadsFound.join(" | ")} ***` : newLeadsFound.join(" | ");
-        
-        const scratchData = [{ name: data.lagWinner, wins: parseInt(data.pA.wins), isWinner: (data.matchWinner === data.lagWinner) }, { name: data.lagLoser, wins: parseInt(data.pB.wins), isWinner: (data.matchWinner === data.lagLoser) }].map(p => ({
-            name: p.name, count: 5 + (p.wins > 0 ? 1 : 0) + (p.isWinner ? 1 : 0)
-        }));
-
-        fetch(API_SCRATCH, { method: "POST", mode: "no-cors", body: JSON.stringify({ type: "ALLOWANCE_UPDATE", players: scratchData }) });
         fetch(API_BROADCAST, { method: "POST", mode: "no-cors", body: JSON.stringify({ announcement: msg }) });
     }
+
+    const scratchData = [
+        { name: data.lagWinner, wins: parseInt(data.pA.wins) || 0, isWinner: (data.matchWinner === data.lagWinner) },
+        { name: data.lagLoser, wins: parseInt(data.pB.wins) || 0, isWinner: (data.matchWinner === data.lagLoser) }
+    ].map(p => ({
+        name: p.name,
+        count: 5 + (p.wins > 0 ? 1 : 0) + (p.isWinner ? 1 : 0)
+    }));
+
+    fetch(API_SCRATCH, { method: "POST", mode: "no-cors", keepalive: true, body: JSON.stringify({ type: "ALLOWANCE_UPDATE", players: scratchData }) });
 
     fetch(API_SUBMIT, { method: "POST", mode: "no-cors", body: JSON.stringify(data) }).then(() => {
         loader.style.display = "none";
@@ -651,7 +655,6 @@ document.getElementById("submitMatch").onclick = async function() {
         saveNow();
     });
 };
-
 function findMatchup(teamNumber) {
     if (typeof scheduleData === 'undefined') return null;
     const activeWeek = getActiveWeek();
