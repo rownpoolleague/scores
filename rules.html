@@ -22,6 +22,63 @@ header {
     padding: 5px;
 }
 
+.search-bar {
+    position: sticky;
+    top: 0;
+    background: #000;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    z-index: 1000;
+    border-bottom: 2px solid #1e90ff;
+}
+
+.search-bar input {
+    width: 100%;
+    max-width: 300px;
+    padding: 8px 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+}
+
+.search-bar button {
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    background: #1e90ff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-bar button:disabled {
+    background: #555;
+    cursor: default;
+}
+
+#searchCount {
+    color: #fff;
+    font-size: 14px;
+    min-width: 60px;
+    text-align: center;
+}
+
+mark {
+    background: #ffeb3b;
+    color: #000;
+    padding: 0 2px;
+}
+
+mark.active-match {
+    background: #ff9800;
+    color: #000;
+}
+
 main {
     max-width: 1100px;
     margin: auto;
@@ -37,7 +94,7 @@ nav {
 nav ul a {
     color: #1e90ff;          /* force blue */
     text-decoration: underline;
-};
+}
 
 nav li {
     margin: 6px 0;
@@ -52,7 +109,8 @@ nav a {
 nav a:hover {
     text-decoration: underline;
 }
-    nav strong {
+
+nav strong {
     display: block;
     text-align: center;
     color: #1e90ff;            /* blue text */
@@ -72,20 +130,21 @@ footer {
     padding: 20px;
     font-weight: bold;
 }
-    /* Container for floating buttons */
-    .floating-buttons {
-        position: fixed;
-        bottom: 5px;
-        left: 0;
-        width: 100%;
-        display: flex;
-        justify-content: center;
-        gap: 25px; /* Space between buttons */
-        z-index: 999;
-    }
 
-    /* Button styling */
-    .fab {
+/* Container for floating buttons */
+.floating-buttons {
+    position: fixed;
+    bottom: 5px;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* Space between buttons */
+    z-index: 999;
+}
+
+/* Button styling */
+.fab {
     background-color: #000;
     color: white;
     border: none;
@@ -97,9 +156,9 @@ footer {
     transition: background-color 0.3s ease;
 }
 
-    .fab:hover {
-        background-color: #0056b3;
-    }
+.fab:hover {
+    background-color: #0056b3;
+}
 </style>
 </head>
 
@@ -108,6 +167,14 @@ footer {
 <header>
     <h1>R-OWN Pool League Rules</h1>
 </header>
+
+<div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search rules..." aria-label="Search rules">
+    <button type="button" id="prevMatch" disabled>Prev</button>
+    <button type="button" id="nextMatch" disabled>Next</button>
+    <button type="button" id="clearSearch">Clear</button>
+    <span id="searchCount"></span>
+</div>
 
 <main>
 
@@ -125,7 +192,7 @@ footer {
 </ul>
 </nav>
 
-<pre>
+<pre id="rulesContent">
 <a id="league-admin"></a>
 R-OWN Pool League Rules
 
@@ -313,5 +380,110 @@ R-OWN Pool League
     <button class="fab" onclick="document.getElementById('contents').scrollIntoView({ behavior: 'smooth' });">To the Top</button>
     <button class="fab" onclick="window.location.href='index.html'">Main Menu</button>
 </div>
+
+<script>
+const searchInput = document.getElementById('searchInput');
+const prevBtn = document.getElementById('prevMatch');
+const nextBtn = document.getElementById('nextMatch');
+const clearBtn = document.getElementById('clearSearch');
+const searchCount = document.getElementById('searchCount');
+const rulesContent = document.getElementById('rulesContent');
+const originalHTML = rulesContent.innerHTML;
+
+let matches = [];
+let currentIndex = -1;
+
+function escapeRegExp(str) {
+    return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function updateActiveMatch() {
+    matches.forEach(m => m.classList.remove('active-match'));
+    if (matches.length === 0) {
+        searchCount.textContent = searchInput.value.trim() ? '0 / 0' : '';
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+        return;
+    }
+    const active = matches[currentIndex];
+    active.classList.add('active-match');
+    active.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    searchCount.textContent = `${currentIndex + 1} / ${matches.length}`;
+    prevBtn.disabled = matches.length < 2;
+    nextBtn.disabled = matches.length < 2;
+}
+
+function runSearch() {
+    const query = searchInput.value.trim();
+    rulesContent.innerHTML = originalHTML;
+    matches = [];
+    currentIndex = -1;
+
+    if (!query) {
+        updateActiveMatch();
+        return;
+    }
+
+    const regex = new RegExp(escapeRegExp(query), 'gi');
+    const walker = document.createTreeWalker(rulesContent, NodeFilter.SHOW_TEXT);
+    const textNodes = [];
+    let node;
+    while ((node = walker.nextNode())) {
+        if (regex.test(node.nodeValue)) {
+            textNodes.push(node);
+        }
+        regex.lastIndex = 0;
+    }
+
+    textNodes.forEach(textNode => {
+        const frag = document.createDocumentFragment();
+        const text = textNode.nodeValue;
+        let lastIndex = 0;
+        let match;
+        while ((match = regex.exec(text)) !== null) {
+            frag.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+            const mark = document.createElement('mark');
+            mark.textContent = match[0];
+            frag.appendChild(mark);
+            matches.push(mark);
+            lastIndex = match.index + match[0].length;
+        }
+        frag.appendChild(document.createTextNode(text.slice(lastIndex)));
+        textNode.parentNode.replaceChild(frag, textNode);
+    });
+
+    if (matches.length > 0) {
+        currentIndex = 0;
+    }
+    updateActiveMatch();
+}
+
+searchInput.addEventListener('input', runSearch);
+
+searchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && matches.length > 0) {
+        currentIndex = (currentIndex + 1) % matches.length;
+        updateActiveMatch();
+    }
+});
+
+prevBtn.addEventListener('click', () => {
+    if (matches.length === 0) return;
+    currentIndex = (currentIndex - 1 + matches.length) % matches.length;
+    updateActiveMatch();
+});
+
+nextBtn.addEventListener('click', () => {
+    if (matches.length === 0) return;
+    currentIndex = (currentIndex + 1) % matches.length;
+    updateActiveMatch();
+});
+
+clearBtn.addEventListener('click', () => {
+    searchInput.value = '';
+    runSearch();
+    searchInput.focus();
+});
+</script>
 </body>
 </html>
