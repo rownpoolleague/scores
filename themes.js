@@ -3,7 +3,7 @@
    ===================================== */
 
 // CHANGE THIS ONE VALUE TO SWITCH THEMES
-const ACTIVE_THEME = "halloween";
+const ACTIVE_THEME = "default";
 
 // Apply the selected theme
 document.documentElement.setAttribute("data-theme", ACTIVE_THEME);
